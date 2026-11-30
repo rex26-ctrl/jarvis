@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1c">
+
+    <title>JARVIS | Personal Desktop Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-grid"></div>
+    <canvas id="particles"></canvas>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <span class="logo-box">J</span>
+                JARVIS<span class="logo-accent">.</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#download" class="nav-download">Download ↗</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    JARVIS SYSTEM ONLINE
+                </div>
+
+                <p class="eyebrow">YOUR PERSONAL DESKTOP ASSISTANT</p>
+
+                <h1>
+                    YOUR PC.<br>
+                    YOUR COMMAND.<br>
+                    <span class="gradient-text">YOUR JARVIS.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Meet your personal Windows desktop assistant.
+                    Control your PC, interact using your voice and
+                    experience a smarter way to use your computer.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="downloadJarvis()"
+                       download
+                       class="btn download-btn">
+
+                        <svg class="windows-icon" viewBox="0 0 24 24">
+                            <path fill="currentColor" d="M1 4.5 10.5 3v8H1V4.5Z"/>
+                            <path fill="currentColor" d="M12 2.8 23 1v10H12V2.8Z"/>
+                            <path fill="currentColor" d="M1 12.5h9.5v8L1 19v-6.5Z"/>
+                            <path fill="currentColor" d="M12 12.5h11v10L12 20.8v-8.3Z"/>
+                        </svg>
+
+                        Download for Windows
+                    </a>
+
+                    <a href="#features" class="btn explore-btn">
+                        Explore Features <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-info">
+                    <span>✦ Windows Only</span>
+                    <span>✦ Voice Powered</span>
+                    <span>✦ Python Based</span>
+                </div>
+
+            </div>
+
+
+            <!-- ANIMATED JARVIS HUD -->
+            <div class="hud-container reveal">
+
+                <div class="hud-glow"></div>
+
+                <div class="hud-circle circle-1"></div>
+                <div class="hud-circle circle-2"></div>
+                <div class="hud-circle circle-3"></div>
+
+                <div class="hud-ticks"></div>
+
+                <div class="hud-core">
+                    <span>J</span>
+                </div>
+
+                <div class="hud-label top-label">
+                    <span class="status-dot"></span>
+                    SYSTEM ACTIVE
+                </div>
+
+                <div class="hud-label bottom-label">
+                    JARVIS INTELLIGENCE
+                </div>
+
+                <div class="hud-data data-left">
+                    SYS.01<br>
+                    <strong>READY</strong>
+                </div>
+
+                <div class="hud-data data-right">
+                    STATUS<br>
+                    <strong>100%</strong>
+                </div>
+
+                <div class="hud-line left-line"></div>
+                <div class="hud-line right-line"></div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features section" id="features">
+
+            <div class="section-heading reveal">
+
+                <p class="eyebrow">JARVIS CAPABILITIES</p>
+
+                <h2>
+                    Intelligence meets
+                    <span class="gradient-text">Control.</span>
+                </h2>
+
+                <p>
+                    Powerful desktop features in one intelligent assistant.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon">🎙</div>
+                    <span class="feature-number">01</span>
+                    <h3>Voice Interaction</h3>
+                    <p>
+                        Interact with JARVIS using voice commands
+                        and speech recognition.
+                    </p>
+                    <div class="feature-line"></div>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon">⌘</div>
+                    <span class="feature-number">02</span>
+                    <h3>PC Control</h3>
+                    <p>
+                        Perform supported computer tasks using
+                        convenient commands.
+                    </p>
+                    <div class="feature-line"></div>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon">⚡</div>
+                    <span class="feature-number">03</span>
+                    <h3>App Launcher</h3>
+                    <p>
+                        Open and manage supported desktop
+                        applications with ease.
+                    </p>
+                    <div class="feature-line"></div>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon">◉</div>
+                    <span class="feature-number">04</span>
+                    <h3>Smart Interface</h3>
+                    <p>
+                        A modern desktop interface designed
+                        for convenient interaction.
+                    </p>
+                    <div class="feature-line"></div>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon">⚙</div>
+                    <span class="feature-number">05</span>
+                    <h3>System Utilities</h3>
+                    <p>
+                        Access supported Windows utilities
+                        through simple commands.
+                    </p>
+                    <div class="feature-line"></div>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon">✧</div>
+                    <span class="feature-number">06</span>
+                    <h3>Personal Assistant</h3>
+                    <p>
+                        Bring everyday desktop interactions
+                        together in one place.
+                    </p>
+                    <div class="feature-line"></div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+
+            <div class="about-visual reveal">
+
+                <div class="about-ring ring-1"></div>
+                <div class="about-ring ring-2"></div>
+                <div class="about-ring ring-3"></div>
+
+                <div class="about-core">J</div>
+
+                <span class="orbit-dot dot-1"></span>
+                <span class="orbit-dot dot-2"></span>
+
+            </div>
+
+
+            <div class="about-content reveal">
+
+                <p class="eyebrow">INTRODUCING JARVIS</p>
+
+                <h2>
+                    A smarter way to interact with your
+                    <span class="gradient-text">Windows PC.</span>
+                </h2>
+
+                <p>
+                    JARVIS is a Python-powered desktop assistant
+                    designed to bring voice interaction and useful
+                    computer controls into one modern application.
+                </p>
+
+                <div class="about-points">
+                    <div><span>✓</span> Modern desktop experience</div>
+                    <div><span>✓</span> Voice-based interaction</div>
+                    <div><span>✓</span> Convenient PC commands</div>
+                    <div><span>✓</span> Customizable interface</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOWNLOAD -->
+        <section class="download-section section" id="download">
+
+            <div class="download-box reveal">
+
+                <div class="download-glow"></div>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    READY FOR DOWNLOAD
+                </div>
+
+                <p class="eyebrow">YOUR ASSISTANT IS WAITING</p>
+
+                <h2>
+                    Initialize Your
+                    <span class="gradient-text">JARVIS.</span>
+                </h2>
+
+                <p>
+                    Bring your personal desktop assistant to your
+                    Windows PC. Download JARVIS and get started.
+                </p>
+
+                <a href="downloads/jarvis.py"
+                   download
+                   class="btn download-btn main-download">
+
+                    <svg class="windows-icon" viewBox="0 0 24 24">
+                        <path fill="currentColor" d="M1 4.5 10.5 3v8H1V4.5Z"/>
+                        <path fill="currentColor" d="M12 2.8 23 1v10H12V2.8Z"/>
+                        <path fill="currentColor" d="M1 12.5h9.5v8L1 19v-6.5Z"/>
+                        <path fill="currentColor" d="M12 12.5h11v10L12 20.8v-8.3Z"/>
+                    </svg>
+
+                    DOWNLOAD FOR WINDOWS
+                </a>
+
+                <div class="download-meta">
+                    <span>▣ WINDOWS ONLY</span>
+                    <span>▣ PYTHON SOURCE</span>
+                    <span>▣ SETUP REQUIRED</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="#home" class="logo">
+            <span class="logo-box">J</span>
+            JARVIS<span class="logo-accent">.</span>
+        </a>
+
+        <p>Designed for a smarter desktop experience.</p>
+
+        <div class="footer-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
