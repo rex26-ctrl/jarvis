@@ -189,7 +189,3 @@ document.addEventListener("click", (event) => {
     }
 
 });
-
-function downloadJarvis() {
-    window.location.href = "https://github.com/rex26-ctrl/jarvis/releases/download/v1.0.0/Jarvis.exe";
-}
