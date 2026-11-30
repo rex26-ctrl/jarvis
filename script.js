@@ -191,8 +191,5 @@ document.addEventListener("click", (event) => {
 });
 
 function downloadJarvis() {
-    const link = document.createElement("a");
-    link.href = "Jarvis.exe";
-    link.download = "Jarvis.exe";
-    link.click();
+    window.location.href = "https://github.com/rex26-ctrl/jarvis/releases/download/v1.0.0/Jarvis.exe";
 }
